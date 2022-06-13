@@ -2,6 +2,9 @@
 
 Relógio construído com as tecnologias HTML5, CSS3 e JavaScript.
 Com o passar das horas, o background e a foto apresentada são alteradas automaticamente.
+Projeto utiliza a hora do sistema para fazer as alterações.
+
+[Relegio](https://jonathanhora.github.io/RelogioJS/)
 
 
 |Hora|Background|imagem|
